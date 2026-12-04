@@ -24,6 +24,18 @@ cd frontend-project-44
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
 
+## Check lint and format
+
+```sh
+$ make lint
+```
+
+### Fix lint and format
+
+```sh
+$ make lint-fix
+```
+
 ---
 
 <details>
