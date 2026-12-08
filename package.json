@@ -1,6 +1,6 @@
 {
   "name": "frontend-project-44",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "[![hexlet-check](https://github.com/lihomanova/frontend-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/lihomanova/frontend-project-44/actions)",
   "homepage": "https://github.com/lihomanova/frontend-project-44#readme",
   "bugs": {
@@ -25,6 +25,6 @@
     "oxlint": "^1.96.0"
   },
   "bin": {
-  "brain-games": "bin/brain-games.js"
-}
+    "brain-games": "bin/brain-games.js"
+  }
 }
