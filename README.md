@@ -6,7 +6,6 @@
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/frontend
 
-
 ## Стек
 
 - JavaScript
