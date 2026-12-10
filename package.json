@@ -13,8 +13,8 @@
     "url": "git+https://github.com/lihomanova/frontend-project-44.git"
   },
   "bin": {
-    "brain-games": "bin/brain-games.js",
-    "brain-even": "bin/brain-even.js"
+    "brain-even": "bin/brain-even.js",
+    "brain-games": "bin/brain-games.js"
   },
   "type": "module",
   "main": "index.js",

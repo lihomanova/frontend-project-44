@@ -9,4 +9,4 @@ console.log("Hi " + getUserName() + "!");
 
 console.log('Answer "yes" if the number is even, otherwise answer "no".');
 
-console.log('Question: ' + getRandomNum());
+console.log("Question: " + getRandomNum());
