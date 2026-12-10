@@ -12,8 +12,6 @@
 
 ## Установка
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
-
 ```bash
 git clone https://github.com/lihomanova/frontend-project-44.git
 cd frontend-project-44
@@ -21,7 +19,8 @@ cd frontend-project-44
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Прмер использования brain-even
+https://asciinema.org/a/uwamYbI00P1W8elX
 
 ## Check lint and format
 
