@@ -22,6 +22,9 @@ cd frontend-project-44
 Прмер использования brain-even
 https://asciinema.org/a/uwamYbI00P1W8elX
 
+Пример использования brain-calc
+https://asciinema.org/a/fZMl7bNF7X7yD520
+
 ## Check lint and format
 
 ```sh
