@@ -30,6 +30,10 @@ https://asciinema.org/a/vYzPlSECjQu0CPhY
 
 Примет использования brain-progression
 https://asciinema.org/a/xPLLl73q61Ds752i
+
+Пример использования brain-prime
+https://asciinema.org/a/TiofCS7qFfgredZn
+
 ## Check lint and format
 
 ```sh
