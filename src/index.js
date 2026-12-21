@@ -14,7 +14,7 @@ const app = (gameFunction) => {
     let question = result[0];
     let correctAnswer = result[1];
 
-    console.log('Question: ' + question);
+    console.log("Question: " + question);
 
     let userAnswer = readlineSync.question("Your answer: ");
 
