@@ -25,6 +25,9 @@ https://asciinema.org/a/uwamYbI00P1W8elX
 Пример использования brain-calc
 https://asciinema.org/a/fZMl7bNF7X7yD520
 
+Пример использования brain-gcd
+https://asciinema.org/a/vYzPlSECjQu0CPhY
+
 ## Check lint and format
 
 ```sh
