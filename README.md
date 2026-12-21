@@ -28,6 +28,8 @@ https://asciinema.org/a/fZMl7bNF7X7yD520
 Пример использования brain-gcd
 https://asciinema.org/a/vYzPlSECjQu0CPhY
 
+Примет использования brain-progression
+https://asciinema.org/a/xPLLl73q61Ds752i
 ## Check lint and format
 
 ```sh
