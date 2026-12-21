@@ -6,7 +6,7 @@ console.log('Answer "yes" if the number is even, otherwise answer "no".');
 
 const getEvenData = () => {
   let randomNum = _.random(0, 100);
-  const questionEven = "Question: " + randomNum;
+  const questionEven = randomNum;
 
   let correctAnswerEven = isEven(randomNum);
 
